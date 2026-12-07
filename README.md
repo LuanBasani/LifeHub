@@ -66,7 +66,7 @@ Promover a conscientização ambiental e reduzir o impacto da poluição atravé
 ---
 
 ## 📌 Como acessar
-Para publicar no GitHub Pages: *Settings → Pages → Deploy from a branch → `main` / `(root)`*.
+https://luanbasani.github.io/LifeHub/
 
 ---
 
