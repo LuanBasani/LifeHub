@@ -19,7 +19,8 @@ ul,ol{padding-left:1.2em}
 .topo{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--border)}
 .topo-in{display:flex;align-items:center;justify-content:space-between;height:68px}
 .logo{display:flex;align-items:center;gap:8px;font-weight:800;font-size:22px;color:var(--navy);letter-spacing:-.03em}
-.logo b{color:var(--green)}
+.logo img{height:40px;width:auto;display:block}
+.logo-grande{display:block;margin:0 auto 18px;height:150px;width:auto}
 .nav{display:flex;gap:4px}
 .nav a{padding:8px 14px;border-radius:10px;font-weight:500;font-size:15px;color:var(--muted);transition:all .2s}
 .nav a:hover{color:var(--navy);background:var(--green-l)}
@@ -123,7 +124,6 @@ ul,ol{padding-left:1.2em}
 /* rodape */
 .rodape{background:var(--navy);color:#c8d6e2;padding-top:48px;margin-top:0}
 .rodape .logo{color:#fff}
-.rodape .logo b{color:#6fd18d}
 .rodape-in{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px}
 .rodape h4{color:#fff;font-size:14px;margin-bottom:10px;text-transform:uppercase;letter-spacing:.08em}
 .rodape a:not(.logo){display:block;padding:3px 0;font-size:15px}
