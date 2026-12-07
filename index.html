@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Life Hub · Guia de descarte correto</title>
+<meta name="description" content="Life Hub: guia visual de descarte correto de resíduos e pontos de coleta sustentáveis.">
+<link rel="icon" href="assets/Logos-imagens/LifeHub-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="wrap topo-in">
+    <a class="logo" href="index.html"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path fill="#2e8b4e" d="M20 4C9 4 4 9 4 16c0 1.4.3 2.7.8 3.9C6.2 15.6 9 12.5 13 10.5c-3 2.6-5 5.8-6.1 9.5A9.8 9.8 0 0 0 11 21c7 0 9-6 9-17z"/></svg><span>Life<b>Hub</b></span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">☰</button>
+    <nav class="nav" id="nav" aria-label="Principal"><a href="index.html" aria-current="page">Início</a><a href="categorias.html">Categorias</a><a href="pontos-de-coleta.html">Pontos de coleta</a><a href="sobre.html">Sobre</a></nav>
+  </div>
+</header>
+<main id="conteudo">
+
+<section class="hero">
+  <div class="wrap hero-in">
+    <p class="eyebrow">Guia de descarte correto</p>
+    <h1>Descarte certo,<br><span>sem dúvida.</span></h1>
+    <p class="lead">Digite o que você quer jogar fora e descubra em qual lixeira ele vai, com dicas práticas para cada tipo de resíduo.</p>
+    <form class="busca" id="buscaForm" role="search" autocomplete="off">
+      <label class="sr" for="busca">O que você quer descartar?</label>
+      <input id="busca" type="text" placeholder="Ex.: pilha, caixa de pizza, garrafa pet…" aria-describedby="busca-ajuda">
+      <button type="submit">Buscar</button>
+    </form>
+    <p id="busca-ajuda" class="busca-ajuda">Tente: <button class="chip" data-q="pilha">pilha</button> <button class="chip" data-q="caixa de pizza">caixa de pizza</button> <button class="chip" data-q="óleo de cozinha">óleo de cozinha</button> <button class="chip" data-q="fralda">fralda</button></p>
+    <div id="resultado" class="resultado" aria-live="polite"></div>
+  </div>
+</section>
+<section class="secao">
+  <div class="wrap">
+    <h2 class="titulo">Como funciona</h2>
+    <div class="passos">
+      <div class="passo"><span>1</span><h3>Separe</h3><p>Divida os resíduos por tipo logo no dia a dia: reciclável, orgânico, perigoso e rejeito.</p></div>
+      <div class="passo"><span>2</span><h3>Esvazie e enxágue</h3><p>Embalagens vazias e sem restos de comida são aceitas na triagem e evitam mau cheiro.</p></div>
+      <div class="passo"><span>3</span><h3>Dê o destino certo</h3><p>Coleta seletiva, ecoponto, loja com logística reversa ou compostagem: cada resíduo tem seu caminho.</p></div>
+    </div>
+  </div>
+</section>
+<section class="secao alt">
+  <div class="wrap">
+    <div class="titulo-row"><h2 class="titulo">Escolha uma categoria</h2><a class="mais" href="categorias.html">Ver todas →</a></div>
+    <div class="cat-grid"><a class="cat-card" style="--cat:#1e6bd6" href="categorias/papel.html"><svg class="bin" width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="18" width="40" height="40" rx="5" fill="#1e6bd6"/><rect x="8" y="12" width="48" height="8" rx="3" fill="#1e6bd6" opacity=".78"/><rect x="26" y="7" width="12" height="6" rx="2" fill="#1e6bd6" opacity=".78"/><path d="M24 30h16M24 38h16M24 46h16" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".85"/></svg><h3>Papel</h3><p>Jornais, caixas, cadernos e embalagens longa vida.</p><span class="go">Ver guia →</span></a><a class="cat-card" style="--cat:#d93a3a" href="categorias/plastico.html"><svg class="bin" width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="18" width="40" height="40" rx="5" fill="#d93a3a"/><rect x="8" y="12" width="48" height="8" rx="3" fill="#d93a3a" opacity=".78"/><rect x="26" y="7" width="12" height="6" rx="2" fill="#d93a3a" opacity=".78"/><path d="M24 30h16M24 38h16M24 46h16" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".85"/></svg><h3>Plástico</h3><p>Garrafas PET, potes, embalagens e sacolas limpas.</p><span class="go">Ver guia →</span></a><a class="cat-card" style="--cat:#2f9e55" href="categorias/vidro.html"><svg class="bin" width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="18" width="40" height="40" rx="5" fill="#2f9e55"/><rect x="8" y="12" width="48" height="8" rx="3" fill="#2f9e55" opacity=".78"/><rect x="26" y="7" width="12" height="6" rx="2" fill="#2f9e55" opacity=".78"/><path d="M24 30h16M24 38h16M24 46h16" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".85"/></svg><h3>Vidro</h3><p>Garrafas, potes de conserva e frascos.</p><span class="go">Ver guia →</span></a><a class="cat-card" style="--cat:#e8a900" href="categorias/metal.html"><svg class="bin" width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="18" width="40" height="40" rx="5" fill="#e8a900"/><rect x="8" y="12" width="48" height="8" rx="3" fill="#e8a900" opacity=".78"/><rect x="26" y="7" width="12" height="6" rx="2" fill="#e8a900" opacity=".78"/><path d="M24 30h16M24 38h16M24 46h16" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".85"/></svg><h3>Metal</h3><p>Latas de alumínio e aço, tampas e sucata.</p><span class="go">Ver guia →</span></a><a class="cat-card" style="--cat:#8a5a3c" href="categorias/organico.html"><svg class="bin" width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="18" width="40" height="40" rx="5" fill="#8a5a3c"/><rect x="8" y="12" width="48" height="8" rx="3" fill="#8a5a3c" opacity=".78"/><rect x="26" y="7" width="12" height="6" rx="2" fill="#8a5a3c" opacity=".78"/><path d="M24 30h16M24 38h16M24 46h16" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".85"/></svg><h3>Orgânico</h3><p>Restos de comida, cascas, borra de café e podas.</p><span class="go">Ver guia →</span></a><a class="cat-card" style="--cat:#5b6b7b" href="categorias/eletronico.html"><svg class="bin" width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="18" width="40" height="40" rx="5" fill="#5b6b7b"/><rect x="8" y="12" width="48" height="8" rx="3" fill="#5b6b7b" opacity=".78"/><rect x="26" y="7" width="12" height="6" rx="2" fill="#5b6b7b" opacity=".78"/><path d="M24 30h16M24 38h16M24 46h16" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".85"/></svg><h3>Eletrônicos</h3><p>Celulares, cabos, computadores e eletrodomésticos.</p><span class="go">Ver guia →</span></a><a class="cat-card" style="--cat:#f27a1a" href="categorias/perigoso.html"><svg class="bin" width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="18" width="40" height="40" rx="5" fill="#f27a1a"/><rect x="8" y="12" width="48" height="8" rx="3" fill="#f27a1a" opacity=".78"/><rect x="26" y="7" width="12" height="6" rx="2" fill="#f27a1a" opacity=".78"/><path d="M24 30h16M24 38h16M24 46h16" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".85"/></svg><h3>Perigosos</h3><p>Pilhas, lâmpadas, remédios, óleo de cozinha e químicos.</p><span class="go">Ver guia →</span></a><a class="cat-card" style="--cat:#7b838a" href="categorias/rejeito.html"><svg class="bin" width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="18" width="40" height="40" rx="5" fill="#7b838a"/><rect x="8" y="12" width="48" height="8" rx="3" fill="#7b838a" opacity=".78"/><rect x="26" y="7" width="12" height="6" rx="2" fill="#7b838a" opacity=".78"/><path d="M24 30h16M24 38h16M24 46h16" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".85"/></svg><h3>Não reciclável</h3><p>Rejeitos que vão para o lixo comum.</p><span class="go">Ver guia →</span></a></div>
+  </div>
+</section>
+<section class="secao">
+  <div class="wrap">
+    <h2 class="titulo">Dicas rápidas</h2>
+    <div class="dicas">
+      <div class="dica"><b>♻️ Reduza primeiro</b><p>O melhor resíduo é o que não foi gerado. Prefira refil, sacola reutilizável e produtos duráveis.</p></div>
+      <div class="dica"><b>🧴 Não precisa lavar tudo</b><p>Basta tirar os restos. Evite desperdiçar água com detergente para enxaguar embalagens.</p></div>
+      <div class="dica"><b>🔋 Perigoso não vai no lixo</b><p>Pilhas, lâmpadas, remédios e óleo têm pontos próprios de entrega.</p></div>
+    </div>
+    <div class="cta">
+      <div><h2>Onde levar cada resíduo?</h2><p>Veja os tipos de locais que recebem cada material e abra a busca no mapa para a sua cidade.</p></div>
+      <a class="btn" href="pontos-de-coleta.html">Ver pontos de coleta</a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="rodape">
+  <div class="wrap rodape-in">
+    <div><a class="logo" href="index.html"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path fill="#2e8b4e" d="M20 4C9 4 4 9 4 16c0 1.4.3 2.7.8 3.9C6.2 15.6 9 12.5 13 10.5c-3 2.6-5 5.8-6.1 9.5A9.8 9.8 0 0 0 11 21c7 0 9-6 9-17z"/></svg><span>Life<b>Hub</b></span></a>
+      <p>Pequenas ações, grandes mudanças.</p></div>
+    <div><h4>Navegação</h4><a href="index.html">Início</a><a href="categorias.html">Categorias</a><a href="pontos-de-coleta.html">Pontos de coleta</a><a href="sobre.html">Sobre</a></div>
+    <div><h4>Categorias</h4><a href="categorias/papel.html">Papel</a><a href="categorias/plastico.html">Plástico</a><a href="categorias/vidro.html">Vidro</a><a href="categorias/metal.html">Metal</a></div>
+    <div><h4>&nbsp;</h4><a href="categorias/organico.html">Orgânico</a><a href="categorias/eletronico.html">Eletrônicos</a><a href="categorias/perigoso.html">Perigosos</a><a href="categorias/rejeito.html">Não reciclável</a></div>
+  </div>
+  <div class="wrap copy">Projeto educacional sem fins lucrativos · SENAI Americana</div>
+</footer>
+<script src="js/dados.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
