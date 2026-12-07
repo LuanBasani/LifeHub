@@ -23,15 +23,40 @@ Nosso objetivo é **educar e conscientizar** a população, tornando o processo 
 ---
 
 ## 🚀 Funcionalidades
-- Guia visual de descarte por tipo de resíduo.  
-- Dicas rápidas sobre reciclagem e reutilização.  
-- Lista de pontos de coleta e locais sustentáveis.  
+- **Busca de resíduos:** digite o item (ex.: "pilha", "caixa de pizza") e veja em qual lixeira ele vai.
+- **8 guias por categoria** (papel, plástico, vidro, metal, orgânico, eletrônicos, perigosos e rejeitos), com o que pode, o que não pode, passo a passo e dicas. As cores seguem a Resolução Conama nº 275/2001.
+- **Pontos de coleta:** tipos de locais que recebem cada material e busca no mapa para a cidade do usuário.
+- Site responsivo, acessível (navegação por teclado, contraste) e sem dependências.
 
 ---
 
 ## 🛠️ Tecnologias Utilizadas
-- **HTML5**  
-- **CSS3**  
+- **HTML5**, **CSS3** e **JavaScript** puros, sem frameworks nem build.
+- Fonte Inter (Google Fonts).
+
+---
+
+## ▶️ Como rodar localmente
+Abra o `index.html` no navegador, ou, na raiz do projeto:
+
+```bash
+python -m http.server 8000
+```
+
+Depois acesse http://localhost:8000.
+
+## 🗂️ Estrutura
+```text
+index.html              página inicial com busca
+categorias.html         lista das categorias
+categorias/*.html       um guia por categoria
+pontos-de-coleta.html   onde entregar cada resíduo
+sobre.html              projeto e equipe
+css/style.css           estilos
+js/main.js              menu, busca e filtros
+js/dados.js             itens da busca e cores das categorias
+assets/                 logos e imagens do projeto
+```
 
 ---
 
@@ -40,13 +65,8 @@ Promover a conscientização ambiental e reduzir o impacto da poluição atravé
 
 ---
 
-## 📷 Prévia do Projeto
-<img width="200" height="200" alt="Logo Life Hub" src="assets/Wireframes/wireframe_HOME.jpg" />
-
----
-
 ## 📌 Como acessar
-> Em breve disponibilizaremos o link do projeto hospedado.  
+Para publicar no GitHub Pages: *Settings → Pages → Deploy from a branch → `main` / `(root)`*.
 
 ---
 
